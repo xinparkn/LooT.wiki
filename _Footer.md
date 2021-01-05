@@ -7,3 +7,7 @@ https://www.jianshu.com/u/1d69810aa9f0 爬虫python
 https://angular.cn/ 安哥拉中文
 
 https://www.cnblogs.com/weibanggang/p/9663623.html    git中Bash基本操作命令
+
+https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS 跨源资源共享（CORS）
+
+https://blog.csdn.net/u010131277/article/details/71177055 BCrypt 加密实现
