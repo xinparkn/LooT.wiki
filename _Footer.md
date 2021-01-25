@@ -16,4 +16,7 @@ https://github.com/alibaba
 
 https://jpn.nec.com/SystemDirectorEnterprise/java/overview.html?
 
+
+www.blogjava.net/atealxt/archive/2008/07/17/ant_study_note.html
+
 http://modernmotion.sport-corporations.ru/_nafaret.php?search=ncmeter
