@@ -22,3 +22,5 @@ www.blogjava.net/atealxt/archive/2008/07/17/ant_study_note.html  ant built.xml
 www.cnblogs.com/mingforyou/p/4277411.html ant built.xml 各种标签的说明
 
 http://modernmotion.sport-corporations.ru/_nafaret.php?search=ncmeter
+
+https://www.cnblogs.com/lujiango/p/8630154.html  mybatis-config.xml文件详解
