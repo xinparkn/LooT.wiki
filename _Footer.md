@@ -32,3 +32,5 @@ https://www.intra-mart.jp/
 https://www.terasoluna.jp/
 
 https://ja.osdn.net/projects/terasoluna/wiki/download
+
+https://www.jianshu.com/p/abe718c40ac3 3dsMax 插件 python 开发环境
