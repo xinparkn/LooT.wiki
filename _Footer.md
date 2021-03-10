@@ -1,3 +1,5 @@
+https://jsite.mhlw.go.jp/tokyo-foreigner/chinese/spec/spec_1c.html 日本的劳动法规
+
 https://embed.plnkr.co/uyQhx4DQL9T2J9z3Fc88/
 Angular2 (jasmine)
 https://www.cnblogs.com/laixiangran/p/5060922.html
