@@ -2,6 +2,8 @@ https://9lient.com/listing/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B8%E3%82%A
 
 https://papple23g-ahkcompiler.herokuapp.com/ahktool  AHK 語法產生器
 
+https://zhuanlan.zhihu.com/p/35379309  AutoHotkey 使用方法
+
 https://jsite.mhlw.go.jp/tokyo-foreigner/chinese/spec/spec_1c.html 日本的劳动法规
 
 https://embed.plnkr.co/uyQhx4DQL9T2J9z3Fc88/
