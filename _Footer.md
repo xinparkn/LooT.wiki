@@ -1,5 +1,7 @@
 https://9lient.com/listing/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%B8%E3%82%A7%E3%82%A4%E3%82%A2%E3%82%A4%E3%83%86%E3%82%A3%E6%9D%B1%E4%BA%AC%E9%83%BD/
 
+http://www.okinawaiju.net/　沖縄メモ
+
 https://papple23g-ahkcompiler.herokuapp.com/ahktool  AHK 語法產生器
 
 https://zhuanlan.zhihu.com/p/35379309  AutoHotkey 使用方法
